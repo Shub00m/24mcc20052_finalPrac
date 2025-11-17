@@ -1,1 +1,2 @@
 content of module A
+New changes in ModuleA
